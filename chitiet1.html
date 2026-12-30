@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lẩu Mắm-Miền Tây</title>
+    <!-- Online -->
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script> 
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+  <style>
+    /* Head */
+
+    /* Lau Mam */
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px;
+      background: #FAF7F2;
+      color: #2B2118;
+      font-family: system-ui, -apple-system, sans-serif;
+      line-height: 1.65;
+    }
+    .card {
+      max-width: 680px;
+      margin: 0 auto;
+      background: #FFFFFF;
+      border: 1px solid #EAE2D7;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 10px 28px rgba(43, 33, 24, 0.07);
+    }
+    .card img {
+      width: 100%;
+      height: 360px;
+      object-fit: cover;
+      display: block;
+      background: #EAE2D7;
+    }
+    .body {
+      padding: 24px;
+    }
+    .tag {
+      display: inline-block;
+      background: #7A4B2A;
+      color: #FFFFFF;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: 30px;
+    }
+    p {
+      margin: 0 0 18px;
+      color: #463A30;
+    }
+    h2 {
+      margin: 20px 0 8px;
+      font-size: 18px;
+      color: #5C371E;
+    }
+    ul, ol {
+      margin: 0;
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 6px;
+    }
+
+   /* footer */
+   .footer {
+  width: 100%;          /* Tràn hết chiều ngang giống header */
+  background: #5c2d0c;
+  color: #fff;
+  padding: 36px 24px;
+  border-top: 8px solid #8b4a1b;
+}
+
+.footer-wrap {
+  max-width: 1200px;    /* Căn thẳng hàng với nội dung trang */
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1.1fr 1.2fr;
+  gap: 28px;
+  text-align: left;     /* Chống bị căn giữa */
+}
+
+.footer h2,
+.footer h3 {
+  margin-bottom: 12px;
+  font-size: 18px;
+  color: white;
+}
+
+.footer p {
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 8px;
+  overflow-wrap: anywhere; /* Email dài không làm vỡ khung */
+  color: white;
+}
+
+.footer ul {
+  list-style: none;
+}
+
+.footer li {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+.footer a {
+  display: block;
+  padding: 7px 0;
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+  white-space: nowrap;     /* Giữ "Ẩm thực miền Nam" nằm trên 1 dòng */
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+.socials a {
+  display: inline;
+  padding: 0;
+}
+
+.badge {
+  display: inline-block;
+  background: rgba(0, 0, 0, 0.25);
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+@media (max-width: 820px) {
+  .footer-wrap {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .footer-wrap {
+    grid-template-columns: 1fr;
+  }
+}
+ 
+
+  </style>
+</head>
+<body>
+    <!-- nav -->
+   <div class="container-fluid"> 
+    <!-- Navbar -->
+    <header class="sticky-top bg-white border-bottom shadow-sm">
+        <nav class="navbar navbar-expand-lg navbar-light bg-white py-2">
+          <div class="container">
+            <!-- Logo -->
+            <a class="navbar-brand d-flex align-items-center py-0 gap-2" href="trangchu.html">
+                <img src="IMG/Logo.png"
+                     alt="Ẩm Thực Việt Nam"
+                     class="rounded-circle flex-shrink-0"
+                     style="width: 64px; height: 64px; object-fit: cover; mix-blend-mode: multiply;">
+                <span class="d-flex flex-column lh-1">
+                  <span class="fw-bold text-nowrap" style="color: #5C3A21; font-size: 2rem;">Cửu Long <span style="color: #B4691E;">Food</span></span>
+                  <small class="text-nowrap mt-1" style="color: #8C6239; font-size: 0.72rem;">Ẩm Thực Hội Tụ</small>
+                </span>
+              </a>
+            <!-- Nút menu trên điện thoại -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+              <span class="navbar-toggler-icon"></span>
+            </button>
+      
+            <!-- Menu chính -->
+            <div class="collapse navbar-collapse" id="mainNavbar">
+              <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center gap-lg-2 text-uppercase fw-semibold" style="font-size: 0.9rem;">
+                <li class="nav-item">
+                  <a class="nav-link active" aria-current="page" href="trangchu.html" style="color: #efc076;">Trang chủ</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#" style="color: #301c07;">Giới thiệu</a>
+                </li>
+      
+                <!-- Dropdown Ẩm thực -->
+                <li class="nav-item dropdown">
+                  <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false" style="color: #301c07;">
+                    Ẩm thực
+                  </a>
+                  <ul class="dropdown-menu">
+                    <li><a class="dropdown-item text-none" href="trangcon1.html">Ẩm thực miền Bắc</a></li>
+                    <li><a class="dropdown-item text-none" href="#">Ẩm thực miền Nam</a></li>
+                    <li><a class="dropdown-item text-none" href="#">Ẩm thực miền Tây</a></li>
+                    <li><a class="dropdown-item text-none" href="#">Ẩm thực miền Trung</a></li>
+                    <li><a class="dropdown-item text-none" href="#">Ẩm thực Tây Bắc</a></li>
+                    <li><a class="dropdown-item text-none" href="#">Ẩm thực Tây Nguyên</a></li>
+                  </ul>
+                </li>
+      
+                <li class="nav-item">
+                  <a class="nav-link" href="#" style="color: #301c07;">Bí Kiếp Nấu Ăn Ngon</a>
+                </li>
+                <!-- Form tìm kiếm -->
+                <li class="nav-item ms-lg-2 my-2 my-lg-0">
+                  <form class="d-flex" role="search">
+                    <input class="form-control form-control-sm rounded-pill me-1" type="search" placeholder="Search..." aria-label="Search" style="width: 150px;">
+                  </form>
+                </li>
+      
+                <!-- Nút Liên hệ ngay -->
+                <li class="nav-item ms-lg-2">
+                  <a href="#" class="btn btn-primary rounded-pill px-3 py-1 fw-semibold text-uppercase" style="font-size: 0.85rem;" >
+                    Liên hệ ngay
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </nav>
+      </header>
+<!-- nav -->
+  <article class="card my-4">
+    <img src="IMGTrangCon/laumam.jpg" alt="Lẩu Mắm miền Tây" />
+    <div class="body">
+      <span class="tag">ẨM THỰC MIỀN TÂY</span>
+      <h1>Lẩu Mắm</h1>
+      <p>
+        Lẩu mắm là biểu tượng ẩm thực miền Tây, kết hợp mùi thơm nồng đặc trưng của mắm cá linh, cá sặc hòa cùng nước dừa tươi, sả băm và cà tím. Khi ăn, người ta nhúng thêm thịt ba rọi, tôm, mực, cá hú và hàng chục loại rau đồng xanh mướt. Nếu đi đúng mùa nước nổi, lẩu cá linh bông điên điển chua thanh, béo ngọt lại là lựa chọn không thể bỏ qua.
+      </p>
+
+      <h2 style="background-color: #faf5ee; border-left: 4px solid #fd2ba6;">Nguyên liệu chính</h2>
+      <ul>
+        <li>Mắm cá linh, mắm cá sặc, nước dừa tươi, sả băm, tỏi ớt</li>
+        <li>Thịt ba rọi, cá hú, tôm, mực</li>
+        <li>Cà tím, rau đồng (nhút, muống, kèo nèo, bông điên điển), bún tươi</li>
+      </ul>
+
+      <h2 style="background-color: #faf5ee; border-left: 4px solid #3784db;">Cách nấu nhanh</h2>
+      <ol>
+        <li>Nấu rã mắm với nước lọc rồi lọc qua rây bỏ xương.</li>
+        <li>Phi sả tỏi, đổ nước cốt mắm và nước dừa vào, nêm gia vị vừa ăn.</li>
+        <li>Thả cà tím và cá hú vào nồi, dọn kèm thịt hải sản, rau đồng và bún.</li>
+      </ol>
+
+      <h2 style="background-color: #faf5ee; border-left: 4px solid #ff1010;">Lưu ý để món ăn ngon hơn</h2>
+      <ul>
+        <li>Cho thịt ba rọi, cà tím vào nấu chín trước, sau đó cho tôm, mực, cá hú vào sau để tránh bị bở.</li>
+        <li>Khi ăn giữ lửa liu riu, nhúng các loại rau đồng vào và dùng nóng cùng bún tươi, nước mắm ớt.</li>
+      </ul>
+      
+      <h2 style="background-color: #faf5ee; border-left: 4px solid #32d601;">Món ăn kèm & Mẹo chuẩn vị miền Tây</h2>
+      <ul>
+        <li><strong>Ăn kèm:</strong> Bún tươi, rau nhút, rau muống, kèo nèo, bông điên điển, bông súng.</li>
+        <li><strong>Nước chấm:</strong> Nước mắm mặn dầm ớt hiểm (không pha đường để giữ vị đậm đà).</li>
+        <li><strong>Mẹo hay:</strong> Thêm chút nước dừa tươi giúp nước lẩu dịu ngọt, bớt gắt mùi mắm.</li>
+      </ul>
+
+    </div>
+  </article>
+  <!-- Chi tiết dưới  -->
+
+  <!-- Món liên quan -->
+  <section class="mt-5">
+    <h4 class="fw-bold mb-3" style="color: var(--food-heading);">Món Ngon Miền Tây Khác</h4>
+    <div class="row g-3">
+      <div class="col-12 col-md-6 col-lg-3">
+        <div class="card h-100 border-0 shadow-sm related-card">
+          <img src="IMGTrangCon/bunmam.jpg" class="card-img-top" alt="Bún mắm miền Tây">
+          <div class="card-body d-flex flex-column">
+            <h6 class="card-title fw-bold mb-1">Bún Mắm</h6>
+            <p class="card-text text-muted small mb-3">Đậm đà hương vị cá linh, tôm mực và rau đồng.</p>
+            <a href="chitiet2.html" class="mt-auto text-decoration-none fw-semibold small" style="color: var(--food-accent);">
+              Xem chi tiết &rarr;
+            </a>
+          </div>
+        </div>
+      </div>
+  
+      <div class="col-12 col-md-6 col-lg-3">
+        <div class="card h-100 border-0 shadow-sm related-card">
+          <img src="IMGTrangCon/cakhoto.jpg" class="card-img-top" alt="Cá linh kho tộ">
+          <div class="card-body d-flex flex-column">
+            <h6 class="card-title fw-bold mb-1">Cá Linh Kho Tộ</h6>
+            <p class="card-text text-muted small mb-3">Món đặc sản mùa nước nổi ăn cùng cơm nóng.</p>
+            <a href="chitiet3.html" class="mt-auto text-decoration-none fw-semibold small" style="color: var(--food-accent);">
+              Xem chi tiết &rarr;
+            </a>
+          </div>
+        </div>
+      </div>
+  
+      <div class="col-12 col-md-6 col-lg-3">
+        <div class="card h-100 border-0 shadow-sm related-card">
+          <img src="IMGTrangCon/bunca.jpg" class="card-img-top" alt="Gỏi cuốn tôm thịt">
+          <div class="card-body d-flex flex-column">
+            <h6 class="card-title fw-bold mb-1">Bún Cá</h6>
+            <p class="card-text text-muted small mb-3">TSự kết hợp hoàn hảo giữa nước dùng thanh ngọt ninh từ xương cá, thịt cá lóc đồng chắc ngọt vàng ươm, hòa quyện cùng vị chua dịu của nghệ tươi, me non và các loại rau đồng tươi mát tạo nên sức hấp dẫn khó cưỡng.</p>
+            <a href="chitiet4.html" class="mt-auto text-decoration-none fw-semibold small" style="color: var(--food-accent);">
+              Xem chi tiết &rarr;
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-3">
+        <div class="card h-100 border-0 shadow-sm related-card">
+          <img src="IMGTrangCon/tomthit.jpg" class="card-img-top" alt="Gỏi cuốn tôm thịt">
+          <div class="card-body d-flex flex-column">
+            <h6 class="card-title fw-bold mb-1">Gỏi Cuốn Tôm Thịt</h6>
+            <p class="card-text text-muted small mb-3">Thanh mát, chấm cùng tương đậu hoặc mắm nêm.</p>
+            <a href="chitiet4.html" class="mt-auto text-decoration-none fw-semibold small" style="color: var(--food-accent);">
+              Xem chi tiết &rarr;
+            </a>
+          </div>
+        </div>
+      </div>
+        <!-- Footer -->
+        <footer class="footer">
+          <div class="footer-wrap">
+            <!-- Cột 1 -->
+            <div>
+              <h2>Cửu Long Food</h2>
+              <p>Nơi chia sẻ tinh hoa ẩm thực, văn hoá và con người Việt.</p>
+              
+            </div>
+      
+            <!-- Cột 2 -->
+            <div>
+              <h3>Liên kết nhanh</h3>
+              <ul>
+                <li><a href="#">Trang chủ</a></li>
+                <li><a href="#">Giới thiệu</a></li>
+                <li><a href="#">Ẩm thực</a></li>
+                <li><a href="#">Mẹo nấu ăn</a></li>
+                <li><a href="#">Liên hệ</a></li>
+                <li><a href="#">Người Đại Diện</a></li>
+              </ul>
+            </div>
+      
+            <!-- Cột 3 -->
+            <div>
+              <h3>Danh mục ẩm thực</h3>
+              <ul>
+                <li><a href="trangcon1.html">Ẩm thực miền Bắc</a></li>
+                <li><a href="#">Ẩm thực miền Nam</a></li>
+                <li><a href="#">Ẩm thực miền Tây</a></li>
+                <li><a href="#">Ẩm thực miền Trung</a></li>
+                <li><a href="#">Ẩm thực Tây Bắc</a></li>
+                <li><a href="#">Ẩm thực Tây Nguyên</a></li>
+              </ul>
+            </div>
+      
+            <!-- Cột 4 -->
+            <div>
+              <h3>Thông tin liên hệ</h3>
+              <p>Email: info@cuulongfoodvn.com</p>
+              <p>Hotline: 009 113</p>
+              <p>Địa chỉ: Vĩnh Long, Xã Song Phú</p>
+              <p class="socials">
+                <a href="#">Facebook</a> · <a href="#">TikTok</a> · <a href="#">YouTube</a>
+              </p>
+            </div>
+          </div>
+        </footer>
+  
+</body>
+</html>
